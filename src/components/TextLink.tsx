@@ -18,7 +18,7 @@ export default function TextLink({
     <a
       href={target}
       {...(openInNewTab && { target: "_blank", rel: "noopener noreferrer" })}
-      className={`cursor-pointer hover:text-[#00945b] hover:underline hover:decoration-3 underline-offset-6 ${className}`} >
+      className={`cursor-pointer text-[#2b272e] hover:text-[#2ca567] hover:underline hover:decoration-3 underline-offset-6 ${className}`} >
       {word}
       {openInNewTab && <span className="sr-only">(opens in a new tab)</span>}
     </a>
