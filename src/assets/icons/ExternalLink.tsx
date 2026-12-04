@@ -1,6 +1,6 @@
 type ArrowOutProps = { className?: string };
 
-export default function ArrowOut({ className = "h-5 w-5" }: ArrowOutProps) {
+export default function ArrowOut({ className = "h-5 w-5 cursor-pointer" }: ArrowOutProps) {
   return (
     <svg
       viewBox="0 0 24 24"
