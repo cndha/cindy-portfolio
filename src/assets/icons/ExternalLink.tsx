@@ -5,7 +5,7 @@ export default function ArrowOut({ className = "h-5 w-5 cursor-pointer" }: Arrow
     <svg
       viewBox="0 0 24 24"
       fill="none"
-      stroke="currentColor"
+      stroke="#cde480"
       strokeWidth={1.5}
       strokeLinecap="round"
       strokeLinejoin="round"

@@ -3,10 +3,20 @@
 @theme {
   --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Gloock", ui-serif, Georgia, serif;
+  --font-marker: "Permanent Marker", cursive;
 }
 
 @layer base {
   body {
     background-color: #f0f2e9;
+  }
+  
+  html {
+    scroll-padding-top: 140px;
+    scroll-behavior: smooth;
+    
+    @media (width >= 48rem) {
+      scroll-padding-top: 70px;
+    }
   }
 }

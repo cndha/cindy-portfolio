@@ -17,13 +17,18 @@ export default function HeroSection() {
           </h1>
         </div>
 
-        <div className="relative z-20 bg-[#46523e] h-[40svh] md:h-[60svh] mt-[-6px] md:mt-[-10px] lg:mt-[-15px]">
-          <h2 className="block text-center p-10 text-[#f0f2e9]">
-            I'm on a mission to make the internet more user friendly and less likely of throwing your phone against a wall.
-            <br />
-            <br />
-            I engineer websites to develop efficiently and timely.
-          </h2>
+        <div className="relative z-20 flex min-h-[40svh] items-center justify-center bg-[#46523e] mt-[-6px] md:min-h-[50svh] md:mt-[-10px] lg:mt-[-15px]">
+          <div className="max-w-[60ch] px-6 md:px-12 lg:px-28 py-10 text-center text-[#f0f2e9] text-[21px] md:text-[30px]">
+            <p>
+              I'm a front-end developer, and I'm here so fewer people throw their phone against
+              the wall (or rage-slam their keyboard).
+            </p>
+            <p className="mt-6 lg:mt-10">
+              Whether it's big code-heavy builds or design-forward sites, I prioritize two things:
+              an experience that actually works and feels thoughtful for the user, and beautiful
+              websites built efficiently.
+            </p>
+          </div>
         </div>
       </div>
     </section>
